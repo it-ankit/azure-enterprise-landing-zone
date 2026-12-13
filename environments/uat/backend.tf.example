@@ -1,0 +1,9 @@
+# Rename to backend.tf and configure your Azure Storage remote state backend
+terraform {
+  backend "azurerm" {
+    resource_group_name  = "rg-tfstate-shared"
+    storage_account_name = "sttfstatenextops01"
+    container_name       = "tfstate"
+    key                  = "uat.terraform.tfstate"
+  }
+}

@@ -1,0 +1,29 @@
+# Terraform state and local artifacts
+.terraform/
+.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Variable files (never commit real secrets; commit *.tfvars.example only)
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+!backend.tf.example
+
+# Sensitive keys and local environment files
+*.pem
+*.key
+*.pub
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
