@@ -95,5 +95,5 @@ terraform plan -out=tfplan
 
 ## Author
 
-**Ankit Kumar** — Senior DevSecOps Engineer & Cloud Solutions Architect  
+**Ankit Kumar** — DevSecOps Engineer & Cloud Solutions Architect  
 GitHub: [@it-ankit](https://github.com/it-ankit) | LinkedIn: [in/it-ankit](https://www.linkedin.com/in/it-ankit) | Email: `it.ankit05@gmail.com`
